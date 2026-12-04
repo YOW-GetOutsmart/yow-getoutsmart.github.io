@@ -1,0 +1,1 @@
+var e=(e,t={one:`place`,many:`places`})=>`${e} ${e>1?t.many:t.one}`;export{e as t};

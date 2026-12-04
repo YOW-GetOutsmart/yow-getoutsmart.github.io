@@ -1,0 +1,1 @@
+import{t as e}from"./booking.DUjJ7My0.js";e(),document.addEventListener(`astro:page-load`,()=>e());

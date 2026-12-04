@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Le Grès Buissonnier, journal</title>
+    <link>https://yow-getoutsmart.github.io/journal/</link>
+    <description>Céramique de grès, tournée à la main dans un petit atelier à Metz.</description>
+    <language>fr</language>
+    <item>
+      <title>Les bols de l'hiver</title>
+      <link>https://yow-getoutsmart.github.io/journal/les-bols-de-lhiver/</link>
+      <guid isPermaLink="true">https://yow-getoutsmart.github.io/journal/les-bols-de-lhiver/</guid>
+      <pubDate>Thu, 12 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Quand le froid s'installe, l'atelier ressemble à une cuisine : on tourne des bols larges, faits pour les deux mains.</description>
+    </item>
+    <item>
+      <title>Céladon &amp; cendre</title>
+      <link>https://yow-getoutsmart.github.io/journal/celadon-cendre/</link>
+      <guid isPermaLink="true">https://yow-getoutsmart.github.io/journal/celadon-cendre/</guid>
+      <pubDate>Mon, 28 Sep 2026 08:30:00 GMT</pubDate>
+      <description>Deux émaux, un même four : le céladon doux et la cendre qui coule. Comment ils se parlent.</description>
+    </item>
+    <item>
+      <title>Une journée au four</title>
+      <link>https://yow-getoutsmart.github.io/journal/une-journee-au-four/</link>
+      <guid isPermaLink="true">https://yow-getoutsmart.github.io/journal/une-journee-au-four/</guid>
+      <pubDate>Sun, 14 Jun 2026 07:00:00 GMT</pubDate>
+      <description>De l'enfournement à l'ouverture : vingt-quatre heures où l'on ne fait presque rien, sauf attendre.</description>
+    </item>
+    <item>
+      <title>Pourquoi je tourne le grès</title>
+      <link>https://yow-getoutsmart.github.io/journal/pourquoi-je-tourne-le-gres/</link>
+      <guid isPermaLink="true">https://yow-getoutsmart.github.io/journal/pourquoi-je-tourne-le-gres/</guid>
+      <pubDate>Tue, 03 Mar 2026 10:00:00 GMT</pubDate>
+      <description>Le grès est une terre qui résiste : il garde la mémoire du geste, il tient la forme, il supporte la chaleur d'un four qui monte très haut. Quand je l'ai</description>
+    </item>
+    <item>
+      <title>Mes outils préférés</title>
+      <link>https://yow-getoutsmart.github.io/journal/mes-outils-preferes/</link>
+      <guid isPermaLink="true">https://yow-getoutsmart.github.io/journal/mes-outils-preferes/</guid>
+      <pubDate>Tue, 09 Dec 2025 16:45:00 GMT</pubDate>
+      <description>Une éponge, un ébauchoir en bois, un fil à couper : le petit inventaire de ce qui traîne toujours sur mon tour.</description>
+    </item>
+    <item>
+      <title>Préparer un atelier ouvert</title>
+      <link>https://yow-getoutsmart.github.io/journal/preparer-un-atelier-ouvert/</link>
+      <guid isPermaLink="true">https://yow-getoutsmart.github.io/journal/preparer-un-atelier-ouvert/</guid>
+      <pubDate>Tue, 21 Oct 2025 11:15:00 GMT</pubDate>
+      <description>On range, on dépoussière, on étiquette : les coulisses avant d'accueillir du monde.</description>
+    </item>
+    <item>
+      <title>Le tournage, étape par étape</title>
+      <link>https://yow-getoutsmart.github.io/journal/le-tournage-etape-par-etape/</link>
+      <guid isPermaLink="true">https://yow-getoutsmart.github.io/journal/le-tournage-etape-par-etape/</guid>
+      <pubDate>Tue, 05 Aug 2025 09:20:00 GMT</pubDate>
+      <description>Centrer, ouvrir, monter, façonner : les quatre gestes qui reviennent à chaque pièce.</description>
+    </item>
+    <item>
+      <title>Mon premier émail raté</title>
+      <link>https://yow-getoutsmart.github.io/journal/mon-premier-email-rate/</link>
+      <guid isPermaLink="true">https://yow-getoutsmart.github.io/journal/mon-premier-email-rate/</guid>
+      <pubDate>Thu, 17 Apr 2025 14:00:00 GMT</pubDate>
+      <description>Une assiette craquelée, un vert trop vif : le souvenir d'une fournée qui ne ressemblait à rien de prévu.</description>
+    </item>
+  </channel>
+</rss>
